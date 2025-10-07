@@ -1,13 +1,16 @@
-# Hi there, I'm Hemant Sahu 👋
+# Hi there 👋, I'm Hemant Sahu 👨‍💻
 
-A skilled **Mobile App Developer** passionate about crafting high-quality mobile applications from start to end, driven by a love for clean code and teamwork.
+## A Professional **Mobile App Developer** from Indore, India. 
+<br>
+Passionate about crafting high-quality mobile applications from start to end, driven by a love for clean code and teamwork.
 I'm always exploring new technologies and contributing to innovative projects.
+<br>
 I am actively looking for freelance projects where I can help bring ideas to life.. 
 
-### 👨‍💻 About Me
+### ✨ About Me
 
 - 🔭 I’m currently building scalable and efficient apps for Android & iOS.
-- 🌱 I’m currently learning about AI, Nodejs, Flutter, Postgressql, REST APIs.
+- 🌱 I’m currently learning about AI, Backend and REST APIs.
 - 💬 Ask me about anything related to mobile app development!
 - 📫 How to reach me: hemantsahu56088@gmail.com
 
