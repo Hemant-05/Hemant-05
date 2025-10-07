@@ -1,7 +1,8 @@
 # Hi there, I'm Hemant Sahu 👋
 
-A skilled **Mobile App Developer** passionate about crafting beautiful and high-performance applications. 
+A skilled **Mobile App Developer** passionate about crafting high-quality mobile applications from start to end, driven by a love for clean code and teamwork.
 I'm always exploring new technologies and contributing to innovative projects.
+I am actively looking for freelance projects where I can help bring ideas to life.. 
 
 ### 👨‍💻 About Me
 
@@ -12,19 +13,20 @@ I'm always exploring new technologies and contributing to innovative projects.
 
 ### 🛠️ Tech Stack
 
-- **Mobile:** Flutter, Dart, Android
+- **Mobile:** Flutter,Native Android
+- **Language:** Java, Dart, C/C++, Python, JavaScript, HTML, CSS
 - **Backend:** Node.js, Express
-- **Database:** MySQL, MongoDB, Firebase
-- **Tools:** Git, GitHub, Figma
+- **Database:** Postgres SQL, MongoDB, Firebase
+- **Tools:** Git, GitHub, Figma, Android Studio, VS Code
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,android,nodejs,express,mysql,mongodb,firebase,git,github,figma" />
+    <img src="https://skillicons.dev/icons?i=flutter,dart,java,androidstudio,idea,vscode,nodejs,express,postgres,mongodb,firebase,git,github,figma,kali" />
   </a>
 </p>
 
 ### 🤝 Connect with me:
 
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](www.linkedin.com/in/hemant-sahu-06234324a)
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/hemant-sahu-06234324a)
 [<img src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" />](https://x.com/HKINGJI1)
 [<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" />](https://www.instagram.com/hemantsahu0312/)
